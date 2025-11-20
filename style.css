@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("https://th.bing.com/th/id/R.33d875bd8144b61769b45a9437b77767?rik=POprobxH%2boQWWA&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f04%2fPhotos-images-space-wallpaper-HD.jpg&ehk=h5mtVBAEOrqel5ZDqtH5tbt%2bBnfoACziHvZOgNAH8y0%3d&risl=&pid=ImgRaw&r=0"); /* <-- put your space image file here */
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: Georgia, serif;
+  color: white; 
+}
+
+
+.header {
+  border: 4px solid white;
+  margin: 20px;
+  font-size: 24px;
+  text-align: center;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+
+.ez {
+  display: flex;
+  justify-content: center;
+  margin: 25px 0;
+  align-items: flex-start;
+}
+
+.browncat {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+.browncat2 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+
+img {
+  max-width: 750px;
+  max-height: 750px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+}
+
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 10px;
+  font-size: 18px;
+  max-width: 750px;
+  background: rgba(0, 0, 0, 0.5);
+
+  color: white;
+}
+
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  
+  font-family: Georgia, serif;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  
+}
+
